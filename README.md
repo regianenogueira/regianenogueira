@@ -1,7 +1,7 @@
 <h1>👩‍💻 AI-Driven QA | Specification-Driven Testing</h1>
 
 <div>
-  <img src="https://raw.githubusercontent.com/regianenogueira/regianenogueira.github.io/main/images/astronaut.png" 
+  <img src="https://raw.githubusercontent.com/regianenogueira/regianenogueira.github.io/main/images/astronaut_natal.png" 
        width="420" 
        align="right"/>
 
